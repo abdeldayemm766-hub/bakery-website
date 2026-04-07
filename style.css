@@ -447,3 +447,11 @@ h1 {
 #topBtn:hover {
     background-color: #8E7754;
 }
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
